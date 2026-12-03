@@ -1,4 +1,4 @@
-![Rythm Jagga · Android and full-stack developer · Delhi, India](assets/rythm/identity.svg)
+![Rythm Jagga · Android and full-stack developer · Delhi, India](identity.svg)
 
 I’m **Rythm Jagga**. I build Android apps in Kotlin and Jetpack Compose. At Concept Kart, I joined as the second engineer on the founding tech team and built **My Audiocular**, an app that lets listeners tune a compatible DAC from their phone.
 
@@ -7,10 +7,10 @@ I’m **Rythm Jagga**. I build Android apps in Kotlin and Jetpack Compose. At Co
 ## Selected work
 
 <p>
-  <a href="https://play.google.com/store/apps/details?id=com.music.myaudiocular"><img src="assets/rythm/audio.svg" width="410" alt="My Audiocular — open the Android audio app on Google Play"></a>
-  <a href="https://picturetime.in/"><img src="assets/rythm/cinema.svg" width="410" alt="Picturetime — visit the cinema booking platform"></a>
-  <a href="https://github.com/Rythmokay/marketing_management_rythm/blob/main/src/main/java/org/conceptkart/marketing/service/ReviewFinderService.java"><img src="assets/rythm/reviews.svg" width="410" alt="Influencer operations — read the review-finding service"></a>
-  <a href="https://github.com/Rythmokay/assessment/blob/main/docs/profiling/silk_report.md"><img src="assets/rythm/queries.svg" width="410" alt="Django performance — inspect the before-and-after SQL profile"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.music.myaudiocular"><img src="audio.svg" width="410" alt="My Audiocular — open the Android audio app on Google Play"></a>
+  <a href="https://picturetime.in/"><img src="cinema.svg" width="410" alt="Picturetime — visit the cinema booking platform"></a>
+  <a href="https://github.com/Rythmokay/marketing_management_rythm/blob/main/src/main/java/org/conceptkart/marketing/service/ReviewFinderService.java"><img src="reviews.svg" width="410" alt="Influencer operations — read the review-finding service"></a>
+  <a href="https://github.com/Rythmokay/assessment/blob/main/docs/profiling/silk_report.md"><img src="queries.svg" width="410" alt="Django performance — inspect the before-and-after SQL profile"></a>
 </p>
 
 **My Audiocular** · I implemented DAC integration, a 10-band parametric equalizer and AI-assisted EQ recommendations. The Android app and web client share APIs for audio configuration and presets. [Explore the tuning controls](https://conceptkart.com/blogs/guides/my-audiocular-app-guide)
