@@ -1,4 +1,4 @@
-<p align="center"><img src="identity.svg" alt="Rythm Jagga — Android and full-stack engineer in Delhi, India" width="100%"></p>
+<p align="center"><img src="widgets/identity-v2.svg" alt="Rythm Jagga — Android and full-stack engineer in Delhi, India" width="760"></p>
 
 <p align="center">
   <a href="https://rythm-claude.vercel.app">PORTFOLIO</a> &nbsp;·&nbsp;
@@ -8,17 +8,21 @@
 
 ## 01 / Experience
 
-**Android & Full-Stack Developer** · Delhi, India
+<p align="center"><img src="widgets/experience.svg" width="760" alt="Career timeline: Knowledge Excel (Aug–Oct 2025), Picturetime (Feb–May 2026), Concept Kart (May 2026–Present)"></p>
 
-I joined Concept Kart as the second engineer on its founding tech team. My work spans native Android applications, device integration, booking interfaces, backend services and internal operations tools. I focus on turning product requirements into maintainable, working software.
+| Organization / Role | Engineering contributions |
+| :--- | :--- |
+| **Knowledge Excel** · Generative AI Intern | Python microservices for LLM workflows; LangChain, LangGraph, Chroma RAG and Pydantic validation. |
+| **Picturetime Digiplex** · Android & Web Developer Intern | Cinema booking and interactive seat selection, REST API testing, Next.js admin reporting and Excel export. |
+| **Concept Kart** · Android Developer (Full Stack) | Joined as the second engineer on the founding tech team; built My Audiocular, integrated DAC and EQ controls, developed shared APIs and mentored engineers. |
 
 ## 02 / Selected work
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.music.myaudiocular"><img src="widgets/audio.gif" width="48%" alt="My Audiocular — animated 10-band equalizer illustration"></a>
-  <a href="https://picturetime.in/"><img src="widgets/cinema.gif" width="48%" alt="Picturetime — animated cinema seat selection illustration"></a>
-  <a href="https://github.com/Rythmokay/marketing_management_rythm"><img src="widgets/review.gif" width="48%" alt="Influencer operations — animated review tracking illustration"></a>
-  <a href="https://github.com/Rythmokay/fullstack_assessment/blob/main/docs/profiling/silk_report.md"><img src="widgets/query.gif" width="48%" alt="Django query profiling — 1,753 to 4 SQL queries on 250 seeded orders"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.music.myaudiocular"><img src="widgets/audio.gif" width="280" alt="My Audiocular — animated 10-band equalizer illustration"></a>
+  <a href="https://picturetime.in/"><img src="widgets/cinema.gif" width="280" alt="Picturetime — animated cinema seat selection illustration"></a>
+  <a href="https://github.com/Rythmokay/marketing_management_rythm"><img src="widgets/review.gif" width="280" alt="Influencer operations — animated review tracking illustration"></a>
+  <a href="https://github.com/Rythmokay/fullstack_assessment/blob/main/docs/profiling/silk_report.md"><img src="widgets/query.gif" width="280" alt="Django query profiling — 1,753 to 4 SQL queries on 250 seeded orders"></a>
 </p>
 
 | Project | Engineering contribution |
@@ -30,26 +34,26 @@ I joined Concept Kart as the second engineer on its founding tech team. My work 
 
 ## 03 / Engineering evidence
 
-<p align="center"><img src="widgets/impact.svg" width="100%" alt="Django benchmark: 1,753 to 4 queries; 898 to 33 ms total request time; 250 seeded orders"></p>
+<p align="center"><img src="widgets/impact.svg" width="680" alt="Django benchmark: 1,753 to 4 queries; 898 to 33 ms total request time; 250 seeded orders"></p>
 
 Measured in the assessment's seeded development dataset, not a production benchmark. [Inspect the measurements](https://github.com/Rythmokay/fullstack_assessment/blob/main/docs/profiling/silk_report.md).
 
 <p align="center">
-  <a href="https://github.com/Rythmokay/flight"><img src="widgets/flight.gif" width="48%" alt="Flight reservation system — animated route illustration"></a>
-  <a href="https://github.com/Rythmokay/ai-content-studio"><img src="widgets/ai.gif" width="48%" alt="AI Content Studio — animated processing pipeline illustration"></a>
+  <a href="https://github.com/Rythmokay/flight"><img src="widgets/flight.gif" width="280" alt="Flight reservation system — animated route illustration"></a>
+  <a href="https://github.com/Rythmokay/ai-content-studio"><img src="widgets/ai.gif" width="280" alt="AI Content Studio — animated processing pipeline illustration"></a>
 </p>
 
 **Earlier personal projects:** [Flight reservation system](https://github.com/Rythmokay/flight) · [AI Content Studio](https://github.com/Rythmokay/ai-content-studio) · [OpenCV object detection](https://github.com/Rythmokay/opencv-object-detection) · [Knowledge Excel RAG](https://github.com/Rythmokay/knowledge-excel-rag) · [AI news and weather assistant](https://github.com/Rythmokay/ai-news-weather-assistant)
 
-The animated cards are conceptual illustrations of project features, not recordings of the applications.
+<sub>Animated feature illustrations · not application screen recordings.</sub>
 
 ## 04 / Engineering toolkit
 
-<p align="center"><img src="widgets/toolkit.svg" width="100%" alt="Project experience: Kotlin, Compose, React, Next.js, Spring Boot, FastAPI, Django, SQL and REST APIs."></p>
+<p align="center"><img src="widgets/toolkit.svg" width="680" alt="Project experience: Kotlin, Compose, React, Next.js, Spring Boot, FastAPI, Django, SQL and REST APIs."></p>
 
 ## 05 / Current learning · 2027
 
-<p align="center"><img src="widgets/learning.svg" width="100%" alt="2027 engineering journal: learn, implement, test, revise, build"></p>
+<p align="center"><img src="widgets/learning.svg" width="680" alt="2027 engineering journal: learn, implement, test, revise, build"></p>
 
 A fresh engineering journal, organized by discipline. Private tracks are listed by name until they are ready to publish. These are learning goals, not completed qualifications.
 
