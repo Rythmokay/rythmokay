@@ -1,225 +1,72 @@
-<p align="center">
-  <img src="identity.svg" alt="Rythm Jagga · Software Engineer" width="100%" />
-</p>
-
-<h1 align="center">Rythm Jagga</h1>
-<p align="center">
-  <b>Software Engineer · Android · Full-Stack · 2027 Engineering Journey</b>
-</p>
+<p align="center"><img src="identity.svg" alt="Rythm Jagga — Android and full-stack engineer in Delhi, India" width="100%"></p>
 
 <p align="center">
-  <a href="https://rythm-claude.vercel.app">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/rythm-jagga-393791309/">LinkedIn</a> •
-  <a href="mailto:rythm.meta@gmail.com">Email</a>
+  <a href="https://rythm-claude.vercel.app">PORTFOLIO</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/rythm-jagga-393791309/">LINKEDIN</a> &nbsp;·&nbsp;
+  <a href="mailto:rythm.meta@gmail.com">CONTACT</a>
 </p>
+
+## 01 / Experience
+
+**Android & Full-Stack Developer** · Delhi, India
+
+I joined Concept Kart as the second engineer on its founding tech team. My work spans native Android applications, device integration, booking interfaces, backend services and internal operations tools. I focus on turning product requirements into maintainable, working software.
+
+## 02 / Selected work
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Android%20Engineering-black?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-white?style=for-the-badge&logo=github&logoColor=black" />
-  <img src="https://img.shields.io/badge/Focus-Problem%20Solving-black?style=for-the-badge" />
+  <a href="https://play.google.com/store/apps/details?id=com.music.myaudiocular"><img src="widgets/audio.gif" width="48%" alt="My Audiocular — animated 10-band equalizer illustration"></a>
+  <a href="https://picturetime.in/"><img src="widgets/cinema.gif" width="48%" alt="Picturetime — animated cinema seat selection illustration"></a>
+  <a href="https://github.com/Rythmokay/marketing_management_rythm"><img src="widgets/review.gif" width="48%" alt="Influencer operations — animated review tracking illustration"></a>
+  <a href="https://github.com/Rythmokay/fullstack_assessment/blob/main/docs/profiling/silk_report.md"><img src="widgets/query.gif" width="48%" alt="Django query profiling — 1,753 to 4 SQL queries on 250 seeded orders"></a>
 </p>
 
----
+| Project | Engineering contribution |
+| :--- | :--- |
+| **My Audiocular** | Kotlin and Jetpack Compose; DAC integration, 10-band parametric EQ, AI-assisted EQ recommendations and shared configuration APIs. [App](https://play.google.com/store/apps/details?id=com.music.myaudiocular) · [Guide](https://conceptkart.com/blogs/guides/my-audiocular-app-guide) |
+| **Picturetime** | Interactive seat selection for Android and web; booking API integration; Next.js administrative reporting and export workflows. [Website](https://picturetime.in/) |
+| **Influencer operations** | React and Spring Boot portal connecting shipments, returns and YouTube review tracking. [Repository](https://github.com/Rythmokay/marketing_management_rythm) |
+| **Django performance** | Reduced SQL queries from 1,753 to 4 on the same 250 seeded orders; designed a rate-limited Celery queue with tests. [Profiling report](https://github.com/Rythmokay/fullstack_assessment/blob/main/docs/profiling/silk_report.md) |
 
-## 01 — About Me
+## 03 / Engineering evidence
 
-I build **mobile and full-stack applications** with a strong focus on **engineering quality, practical architecture, maintainability, and learning by building**.
+<p align="center"><img src="widgets/impact.svg" width="100%" alt="Django benchmark: 1,753 to 4 queries; 898 to 33 ms total request time; 250 seeded orders"></p>
 
-Starting in **2027**, I am rebuilding my GitHub into a **clean, structured engineering journal** — where every repository reflects a real learning track, implementation journey, experiments, documentation, and progressively stronger projects.
-
-This profile is meant to show:
-
-- what I am learning,
-- what I have already built,
-- what I can engineer next.
-
----
-
-## 02 — Experience Highlights
-
-### Android / Full-Stack Developer
-I have worked on real software products involving **Android development, backend integration, dashboards, product workflows, and applied engineering problem solving**.
-
-#### Notable work:
-- **My Audiocular**  
-  Built an Android audio application with **DAC integration**, **parametric EQ controls**, and **AI-assisted EQ recommendations**.  
-  [Google Play](https://play.google.com/store/apps/details?id=com.music.myaudiocular)
-
-- **Picturetime**  
-  Worked on **interactive seat selection**, **booking API integration**, and **administrative reporting workflows** for Android and web.  
-  [Website](https://picturetime.in/)
-
-- **Influencer Operations / Marketing Workflow System**  
-  Built workflows around **product shipment tracking**, **review tracking**, and operational tooling using **React + Spring Boot**.
-
----
-
-## 03 — 2027 Engineering Rebuild
-
-> A structured repository system for focused growth.
-
-| Repository | Domain | What it will contain | Status |
-|---|---|---|---|
-| `competitive-programming` | Competitive Programming | C++, STL, Codeforces, CodeChef, contest notes, editorials, templates | Planned |
-| `data-structures-and-algorithms` | DSA | Data structures, algorithm patterns, LeetCode, complexity notes | Active / Reset Planned |
-| `android-engineering` | Android | Kotlin, Jetpack Compose, MVVM, Coroutines, Flow, Room, Retrofit, testing | Planned |
-| `backend-engineering` | Backend | Java, Spring Boot, REST APIs, SQL, security, caching, distributed basics | Planned |
-| `full-stack-project` | Full Stack | Production-grade end-to-end project work with frontend + backend + DB | Planned |
-| `system-design` | System Design | LLD, HLD, diagrams, scalability, design trade-offs, case studies | Planned |
-| `ai-engineering` | AI / GenAI | Python, ML, NLP, LLMs, RAG, agents, evaluation, applied AI systems | Planned |
-| `qa-engineering` | QA / SDET | Test cases, API testing, automation, Playwright, Selenium, Appium, CI quality | Planned |
-| `shopify-engineering` | Shopify | Liquid, theme development, custom sections, storefront and app integrations | Planned |
-| `devops-cybersecurity` | DevOps + Security | Linux, Docker, CI/CD, cloud basics, networking, security fundamentals | Planned |
-| `developer-portfolio` | Portfolio | Personal website, technical writing, polished public presentation | Existing / Refresh Planned |
-
----
-
-## 04 — Core Engineering Tracks
-
-### Mobile Engineering
-- Android fundamentals
-- Kotlin
-- Jetpack Compose
-- MVVM
-- Coroutines / Flow
-- Room / Retrofit
-- Performance and architecture
-- Testing and release practices
-
-### Backend Engineering
-- Core Java
-- Spring Boot
-- REST APIs
-- Authentication & authorization
-- SQL / PostgreSQL
-- Caching and messaging
-- Clean architecture
-- Integration testing
-
-### Problem Solving
-- C++
-- STL
-- DSA patterns
-- Competitive programming
-- LeetCode
-- Complexity analysis
-- Editorial-based learning
-
-### AI Engineering
-- Python
-- Machine Learning
-- Deep Learning
-- NLP
-- LLMs
-- RAG
-- AI agents
-- Evaluation and applied projects
-
-### QA / Quality Engineering
-- Testing fundamentals
-- Manual testing
-- API testing
-- Playwright
-- Selenium
-- Appium
-- Regression strategy
-- CI quality gates
-
-### DevOps & Cyber Security
-- Linux
-- Shell scripting
-- Docker
-- CI/CD
-- GitHub Actions
-- Networking basics
-- Cloud fundamentals
-- Security principles
-- OWASP basics
-- Secure engineering awareness
-
-### Shopify Engineering
-- Shopify Liquid
-- Theme architecture
-- Sections / blocks
-- Storefront customization
-- App integrations
-- Webhooks
-- Commerce workflows
-
----
-
-## 05 — Previous Projects Before 2027
-
-<details>
-<summary><b>Selected earlier public projects</b></summary>
-
-- [Flight Reservation System](https://github.com/Rythmokay/flight)  
-  Full-stack airline reservation system using **Java, Spring Boot, React, PostgreSQL**.
-
-- [AI Content Studio](https://github.com/Rythmokay/ai-content-studio)  
-  AI-assisted content generation project using **React + FastAPI**.
-
-- [OpenCV Object Detection](https://github.com/Rythmokay/opencv-object-detection)  
-  Computer vision project using **Python, OpenCV, YOLO**.
-
-- [Knowledge Excel RAG](https://github.com/Rythmokay/knowledge-excel-rag)  
-  Retrieval-augmented generation and chatbot experiments.
-
-- [AI News & Weather Assistant](https://github.com/Rythmokay/ai-news-weather-assistant)  
-  News summarization and weather assistant using **Python + Streamlit**.
-
-- [Resume Checker](https://github.com/Rythmokay/resume-checker)  
-  Resume analysis and matching-oriented application.
-
-</details>
-
----
-
-## 06 — Design Philosophy for This GitHub
-
-This GitHub is being rebuilt around a few principles:
-
-- **clarity over clutter**
-- **real progress over fake activity**
-- **implementation over claims**
-- **documentation over confusion**
-- **depth over random repositories**
-- **engineering discipline over noise**
-
----
-
-## 07 — What You’ll See Here Going Forward
-
-As I build through 2027, each repository will gradually include:
-
-- structured notes
-- topic-wise folders
-- mini implementations
-- projects
-- architecture decisions
-- test coverage
-- setup instructions
-- lessons learned
-- revision history
-
----
-
-## 08 — Current Focus
-
-- Android Engineering
-- Backend Engineering
-- DSA / Competitive Programming
-- AI Engineering
-- Full-Stack Project Building
-
----
-
-## 09 — Let’s Connect
-
-If you're hiring for **Android**, **backend**, **full-stack**, or **engineering-focused entry-level roles**, feel free to connect.
+Measured in the assessment's seeded development dataset, not a production benchmark. [Inspect the measurements](https://github.com/Rythmokay/fullstack_assessment/blob/main/docs/profiling/silk_report.md).
 
 <p align="center">
-  <a href="mailto:rythm.meta@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/rythm-jagga-393791309/">LinkedIn</a> •
-  <a href="https://rythm-claude.vercel.app">Portfolio</a>
+  <a href="https://github.com/Rythmokay/flight"><img src="widgets/flight.gif" width="48%" alt="Flight reservation system — animated route illustration"></a>
+  <a href="https://github.com/Rythmokay/ai-content-studio"><img src="widgets/ai.gif" width="48%" alt="AI Content Studio — animated processing pipeline illustration"></a>
 </p>
+
+**Earlier personal projects:** [Flight reservation system](https://github.com/Rythmokay/flight) · [AI Content Studio](https://github.com/Rythmokay/ai-content-studio) · [OpenCV object detection](https://github.com/Rythmokay/opencv-object-detection) · [Knowledge Excel RAG](https://github.com/Rythmokay/knowledge-excel-rag) · [AI news and weather assistant](https://github.com/Rythmokay/ai-news-weather-assistant)
+
+The animated cards are conceptual illustrations of project features, not recordings of the applications.
+
+## 04 / Engineering toolkit
+
+<p align="center"><img src="widgets/toolkit.svg" width="100%" alt="Project experience: Kotlin, Compose, React, Next.js, Spring Boot, FastAPI, Django, SQL and REST APIs."></p>
+
+## 05 / Current learning · 2027
+
+<p align="center"><img src="widgets/learning.svg" width="100%" alt="2027 engineering journal: learn, implement, test, revise, build"></p>
+
+A fresh engineering journal, organized by discipline. Private tracks are listed by name until they are ready to publish. These are learning goals, not completed qualifications.
+
+| Track | Scope |
+| :--- | :--- |
+| `competitive-programming` | C++, STL, Codeforces, CodeChef, contests and upsolving |
+| [data-structures-and-algorithms](https://github.com/Rythmokay/data-structures-and-algorithms) | Algorithms, LeetCode, patterns and complexity |
+| `android-engineering` | Kotlin, Compose, coroutines, architecture and testing |
+| `backend-engineering` | Java, Spring Boot, SQL, security and reliability |
+| `full-stack-project` | End-to-end applications and deployment |
+| `system-design` | LLD, HLD, distributed systems and trade-offs |
+| `ai-engineering` | ML, LLMs, RAG, agents and evaluation |
+| `qa-engineering` | Test design, API/UI automation, performance and CI |
+| `shopify-engineering` | Liquid, themes, apps and commerce APIs |
+| `devops-cybersecurity` (planned) | Linux, containers, CI/CD, cloud, networking and defensive security |
+| [developer-portfolio](https://github.com/Rythmokay/developer-portfolio) | Project documentation and professional website |
+
+**Revision loop:** understand → implement → test → review → revise → build. Each track will document runnable examples, mistakes, corrections and lessons learned. Progress will reflect actual work, not artificial contribution counts.
+
+<p align="center"><a href="mailto:rythm.meta@gmail.com">Open to Android, backend and full-stack engineering opportunities.</a></p>
