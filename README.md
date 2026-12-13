@@ -45,8 +45,6 @@ Measured in the assessment's seeded development dataset, not a production benchm
 
 **Earlier personal projects:** [Flight reservation system](https://github.com/Rythmokay/flight) · [AI Content Studio](https://github.com/Rythmokay/ai-content-studio) · [OpenCV object detection](https://github.com/Rythmokay/opencv-object-detection) · [Knowledge Excel RAG](https://github.com/Rythmokay/knowledge-excel-rag) · [AI news and weather assistant](https://github.com/Rythmokay/ai-news-weather-assistant)
 
-<sub>Animated feature illustrations · not application screen recordings.</sub>
-
 ## 04 / Engineering toolkit
 
 <p align="center"><img src="widgets/toolkit.svg" width="100%" alt="Project experience: Kotlin, Compose, React, Next.js, Spring Boot, FastAPI, Django, SQL and REST APIs."></p>
