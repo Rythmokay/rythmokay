@@ -4,19 +4,40 @@
 
 **Software Engineer · Android & Full-Stack Development**
 
-I build mobile applications and full-stack systems, with an emphasis on reliable software, practical architecture and problem solving. My current engineering focus is Kotlin, Jetpack Compose and backend development; I am also developing my skills in C++ competitive programming, AI engineering, quality engineering and Shopify development.
+I build mobile and full-stack applications. Starting in 2027, I am organizing my GitHub as a public engineering learning journal: focused repositories for concepts, implementations, experiments, tests and projects. The goal is to document what I learn and what I can build, rather than simply collect repositories.
 
 [Portfolio](https://rythm-claude.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rythm-jagga-393791309/) · [Email](mailto:rythm.meta@gmail.com)
 
-## Featured engineering projects
+## 2027 · Engineering learning roadmap
 
-| Project | Focus |
-| --- | --- |
-| [Flight Reservation System](https://github.com/Rythmokay/flight) | Java, Spring Boot, PostgreSQL, React; booking, payments and integration tests |
-| [AI Content Studio](https://github.com/Rythmokay/ai-content-studio) | React and FastAPI; AI-assisted content generation |
-| [OpenCV Object Detection](https://github.com/Rythmokay/opencv-object-detection) | Python, YOLO, image and video detection |
-| [Developer Portfolio](https://github.com/Rythmokay/developer-portfolio) | Next.js, TypeScript, content management and responsive UI |
-| [Data Structures & Algorithms](https://github.com/Rythmokay/data-structures-and-algorithms) | Algorithm implementations and problem-solving practice |
+| Repository | Focus | Status |
+| --- | --- | --- |
+| `competitive-programming` | C++, Codeforces, CodeChef, contest practice and editorials | Planned |
+| `data-structures-and-algorithms` | Algorithms, patterns, complexity and problem solving | 2027 reset planned |
+| `android-engineering` | Kotlin, Compose, coroutines, architecture and testing | Planned |
+| `backend-engineering` | Java, Spring Boot, SQL, APIs, security and reliability | Planned |
+| `full-stack-project` | End-to-end application design, implementation and deployment | Planned |
+| `system-design` | LLD, HLD, distributed systems and engineering trade-offs | Planned |
+| `ai-engineering` | Machine learning, LLMs, RAG, agents and evaluation | Planned |
+| `qa-engineering` | Test design, API/UI automation, performance testing and CI | Planned |
+| `shopify-engineering` | Liquid, themes, commerce APIs and app development | Planned |
+| [developer-portfolio](https://github.com/Rythmokay/developer-portfolio) | Personal website and engineering portfolio | Existing website; 2027 refresh planned |
+
+These tracks are a learning plan, not a claim of mastery or completed work. I intend to document runnable implementations, complexity and design decisions, tests and lessons learned as I progress.
+
+## Previous projects · Before 2027
+
+<details>
+<summary>Selected earlier projects</summary>
+
+- [Flight Reservation System](https://github.com/Rythmokay/flight) — Java, Spring Boot, React and PostgreSQL.
+- [AI Content Studio](https://github.com/Rythmokay/ai-content-studio) — React and FastAPI.
+- [OpenCV Object Detection](https://github.com/Rythmokay/opencv-object-detection) — Python and YOLO.
+- [Knowledge Excel RAG](https://github.com/Rythmokay/knowledge-excel-rag) — chatbot and retrieval experiments.
+- [AI News & Weather Assistant](https://github.com/Rythmokay/ai-news-weather-assistant) — Python and Streamlit.
+- [Earlier DSA practice](https://github.com/Rythmokay/data-structures-and-algorithms) — existing algorithm practice.
+
+</details>
 
 ## Professional work
 
@@ -26,30 +47,12 @@ I build mobile applications and full-stack systems, with an emphasis on reliable
 
 **Influencer operations** — React and Spring Boot portal for product shipment and review tracking.
 
-## Engineering index
+## Learning principles
 
-This index separates existing public projects from planned learning repositories. Planned tracks describe learning goals, not completed projects.
+- Build from fundamentals, then apply concepts in real implementations.
+- Write reproducible setup instructions, tests and design notes.
+- Review failed approaches and document trade-offs.
+- Keep confidential work separate from public learning repositories.
+- Prefer consistent, meaningful progress over artificial contribution counts.
 
-| Track | Scope | Repository |
-| --- | --- | --- |
-| Competitive Programming | C++, Codeforces, CodeChef, contests and editorials | Planned |
-| Data Structures & Algorithms | Patterns, implementations and complexity analysis | [data-structures-and-algorithms](https://github.com/Rythmokay/data-structures-and-algorithms) |
-| Android Engineering | Kotlin, Compose, coroutines, architecture and testing | Planned |
-| Backend Engineering | Java, Spring Boot, REST APIs, SQL and transactions | [flight](https://github.com/Rythmokay/flight) |
-| Full-Stack Engineering | React, Next.js, APIs, databases and deployment | [ai-content-studio](https://github.com/Rythmokay/ai-content-studio) |
-| System Design | LLD, HLD, design trade-offs and scalability | Planned |
-| AI Engineering | RAG, LLM integration, computer vision and evaluation | [knowledge-excel-rag](https://github.com/Rythmokay/knowledge-excel-rag) · [ai-news-weather-assistant](https://github.com/Rythmokay/ai-news-weather-assistant) |
-| QA & Test Automation | Test design, API testing, UI automation, CI and quality gates | Planned |
-| Shopify Development | Liquid, theme development, Storefront APIs and commerce integrations | Planned |
-| Developer Portfolio | Projects, experience and technical writing | [developer-portfolio](https://github.com/Rythmokay/developer-portfolio) |
-
-## Engineering practices
-
-- Clear documentation and reproducible setup instructions
-- Maintainable code, modular architecture and appropriate automated tests
-- Secure configuration and responsible handling of proprietary code
-- Measurable improvements, explicit trade-offs and continuous learning
-
-## Work with me
-
-Open to Android, backend and full-stack software engineering opportunities. [Get in touch](mailto:rythm.meta@gmail.com).
+Open to Android, backend and full-stack engineering opportunities. [Get in touch](mailto:rythm.meta@gmail.com).
