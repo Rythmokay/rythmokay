@@ -1,4 +1,4 @@
-<p align="center"><img src="widgets/identity-v2.svg" alt="Rythm Jagga — Android and full-stack engineer in Delhi, India" width="790"></p>
+<p align="center"><img src="widgets/identity-v2.svg" alt="Rythm Jagga — Android and full-stack engineer in Delhi, India" width="100%"></p>
 
 <p align="center">
   <a href="https://rythm-claude.vercel.app">PORTFOLIO</a> &nbsp;·&nbsp;
@@ -8,7 +8,7 @@
 
 ## 01 / Experience
 
-<p align="center"><img src="widgets/experience.svg" width="790" alt="Career timeline: Knowledge Excel (Aug–Oct 2025), Picturetime (Feb–May 2026), Concept Kart (May 2026–Present)"></p>
+<p align="center"><img src="widgets/experience.svg" width="100%" alt="Career timeline: Knowledge Excel (Aug–Oct 2025), Picturetime (Feb–May 2026), Concept Kart (May 2026–Present)"></p>
 
 | Organization / Role | Engineering contributions |
 | :--- | :--- |
@@ -19,10 +19,10 @@
 ## 02 / Selected work
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.music.myaudiocular"><img src="widgets/audio.gif" width="300" alt="My Audiocular — animated 10-band equalizer illustration"></a>
-  <a href="https://picturetime.in/"><img src="widgets/cinema.gif" width="300" alt="Picturetime — animated cinema seat selection illustration"></a>
-  <a href="https://github.com/Rythmokay/marketing_management_rythm"><img src="widgets/review.gif" width="300" alt="Influencer operations — animated review tracking illustration"></a>
-  <a href="https://github.com/Rythmokay/fullstack_assessment/blob/main/docs/profiling/silk_report.md"><img src="widgets/query.gif" width="300" alt="Django query profiling — 1,753 to 4 SQL queries on 250 seeded orders"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.music.myaudiocular"><img src="widgets/audio.gif" width="49.5%" alt="My Audiocular — animated 10-band equalizer illustration"></a>
+  <a href="https://picturetime.in/"><img src="widgets/cinema.gif" width="49.5%" alt="Picturetime — animated cinema seat selection illustration"></a><br>
+  <a href="https://github.com/Rythmokay/marketing_management_rythm"><img src="widgets/review.gif" width="49.5%" alt="Influencer operations — animated review tracking illustration"></a>
+  <a href="https://github.com/Rythmokay/fullstack_assessment/blob/main/docs/profiling/silk_report.md"><img src="widgets/query.gif" width="49.5%" alt="Django query profiling — 1,753 to 4 SQL queries on 250 seeded orders"></a>
 </p>
 
 | Project | Engineering contribution |
@@ -34,13 +34,13 @@
 
 ## 03 / Engineering evidence
 
-<p align="center"><img src="widgets/impact.svg" width="720" alt="Django benchmark: 1,753 to 4 queries; 898 to 33 ms total request time; 250 seeded orders"></p>
+<p align="center"><img src="widgets/impact.svg" width="100%" alt="Django benchmark: 1,753 to 4 queries; 898 to 33 ms total request time; 250 seeded orders"></p>
 
 Measured in the assessment's seeded development dataset, not a production benchmark. [Inspect the measurements](https://github.com/Rythmokay/fullstack_assessment/blob/main/docs/profiling/silk_report.md).
 
 <p align="center">
-  <a href="https://github.com/Rythmokay/flight"><img src="widgets/flight.gif" width="300" alt="Flight reservation system — animated route illustration"></a>
-  <a href="https://github.com/Rythmokay/ai-content-studio"><img src="widgets/ai.gif" width="300" alt="AI Content Studio — animated processing pipeline illustration"></a>
+  <a href="https://github.com/Rythmokay/flight"><img src="widgets/flight.gif" width="49.5%" alt="Flight reservation system — animated route illustration"></a>
+  <a href="https://github.com/Rythmokay/ai-content-studio"><img src="widgets/ai.gif" width="49.5%" alt="AI Content Studio — animated processing pipeline illustration"></a>
 </p>
 
 **Earlier personal projects:** [Flight reservation system](https://github.com/Rythmokay/flight) · [AI Content Studio](https://github.com/Rythmokay/ai-content-studio) · [OpenCV object detection](https://github.com/Rythmokay/opencv-object-detection) · [Knowledge Excel RAG](https://github.com/Rythmokay/knowledge-excel-rag) · [AI news and weather assistant](https://github.com/Rythmokay/ai-news-weather-assistant)
@@ -49,11 +49,11 @@ Measured in the assessment's seeded development dataset, not a production benchm
 
 ## 04 / Engineering toolkit
 
-<p align="center"><img src="widgets/toolkit.svg" width="720" alt="Project experience: Kotlin, Compose, React, Next.js, Spring Boot, FastAPI, Django, SQL and REST APIs."></p>
+<p align="center"><img src="widgets/toolkit.svg" width="100%" alt="Project experience: Kotlin, Compose, React, Next.js, Spring Boot, FastAPI, Django, SQL and REST APIs."></p>
 
 ## 05 / Current learning · 2027
 
-<p align="center"><img src="widgets/learning.svg" width="720" alt="2027 engineering journal: learn, implement, test, revise, build"></p>
+<p align="center"><img src="widgets/learning.svg" width="100%" alt="2027 engineering journal: learn, implement, test, revise, build"></p>
 
 A fresh engineering journal, organized by discipline. Private tracks are listed by name until they are ready to publish. These are learning goals, not completed qualifications.
 
