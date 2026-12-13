@@ -1,28 +1,55 @@
 ![Rythm Jagga · Android and full-stack developer · Delhi, India](identity.svg)
 
-I’m **Rythm Jagga**. I build Android apps in Kotlin and Jetpack Compose. At Concept Kart, I joined as the second engineer on the founding tech team and built **My Audiocular**, an app that lets listeners tune a compatible DAC from their phone.
+# Rythm Jagga
 
-[Google Play](https://play.google.com/store/apps/details?id=com.music.myaudiocular) · [Portfolio](https://rythm-claude.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rythm-jagga-393791309/) · [Email](mailto:rythm.meta@gmail.com)
+**Software Engineer · Android & Full-Stack Development**
 
-## Selected work
+I build mobile applications and full-stack systems, with an emphasis on reliable software, practical architecture and problem solving. My current engineering focus is Kotlin, Jetpack Compose and backend development; I am also developing my skills in C++ competitive programming, AI engineering, quality engineering and Shopify development.
 
-<p>
-  <a href="https://play.google.com/store/apps/details?id=com.music.myaudiocular"><img src="audio.svg" width="410" alt="My Audiocular — open the Android audio app on Google Play"></a>
-  <a href="https://picturetime.in/"><img src="cinema.svg" width="410" alt="Picturetime — visit the cinema booking platform"></a>
-  <a href="https://github.com/Rythmokay/marketing_management_rythm/blob/main/src/main/java/org/conceptkart/marketing/service/ReviewFinderService.java"><img src="reviews.svg" width="410" alt="Influencer operations — read the review-finding service"></a>
-  <a href="https://github.com/Rythmokay/assessment/blob/main/docs/profiling/silk_report.md"><img src="queries.svg" width="410" alt="Django performance — inspect the before-and-after SQL profile"></a>
-</p>
+[Portfolio](https://rythm-claude.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rythm-jagga-393791309/) · [Email](mailto:rythm.meta@gmail.com)
 
-**My Audiocular** · I implemented DAC integration, a 10-band parametric equalizer and AI-assisted EQ recommendations. The Android app and web client share APIs for audio configuration and presets. [Explore the tuning controls](https://conceptkart.com/blogs/guides/my-audiocular-app-guide)
+## Featured engineering projects
 
-**Picturetime** · I built interactive seat selection for Android and web, tested both clients against the same booking endpoints, and built a Next.js admin portal for filtering events and exporting reports. [Visit Picturetime](https://picturetime.in/)
+| Project | Focus |
+| --- | --- |
+| [Flight Reservation System](https://github.com/Rythmokay/flight) | Java, Spring Boot, PostgreSQL, React; booking, payments and integration tests |
+| [AI Content Studio](https://github.com/Rythmokay/ai-content-studio) | React and FastAPI; AI-assisted content generation |
+| [OpenCV Object Detection](https://github.com/Rythmokay/opencv-object-detection) | Python, YOLO, image and video detection |
+| [Developer Portfolio](https://github.com/Rythmokay/developer-portfolio) | Next.js, TypeScript, content management and responsive UI |
+| [Data Structures & Algorithms](https://github.com/Rythmokay/data-structures-and-algorithms) | Algorithm implementations and problem-solving practice |
 
-**Influencer operations** · I built a React and Spring Boot portal that connects product shipments and returns with YouTube review tracking. The review-finding service is a good entry point for reading the backend. [Browse the repository](https://github.com/Rythmokay/marketing_management_rythm)
+## Professional work
 
-**Django performance** · On a dataset of 250 seeded orders, I reduced the order-summary endpoint from 1,753 SQL queries to 4. The repository includes the profiler output and tests for a rate-limited Celery queue. [Read the measurements](https://github.com/Rythmokay/assessment/blob/main/docs/profiling/silk_report.md) · [Inspect the tests](https://github.com/Rythmokay/assessment/tree/main/notifications/tests)
+**My Audiocular** — Android audio application with DAC integration, parametric equalization and AI-assisted EQ recommendations. [Google Play](https://play.google.com/store/apps/details?id=com.music.myaudiocular)
+
+**Picturetime** — Interactive seat selection for Android and web, booking API integration and administrative reporting. [Website](https://picturetime.in/)
+
+**Influencer operations** — React and Spring Boot portal for product shipment and review tracking.
+
+## Engineering index
+
+This index separates existing public projects from planned learning repositories. Planned tracks describe learning goals, not completed projects.
+
+| Track | Scope | Repository |
+| --- | --- | --- |
+| Competitive Programming | C++, Codeforces, CodeChef, contests and editorials | Planned |
+| Data Structures & Algorithms | Patterns, implementations and complexity analysis | [data-structures-and-algorithms](https://github.com/Rythmokay/data-structures-and-algorithms) |
+| Android Engineering | Kotlin, Compose, coroutines, architecture and testing | Planned |
+| Backend Engineering | Java, Spring Boot, REST APIs, SQL and transactions | [flight](https://github.com/Rythmokay/flight) |
+| Full-Stack Engineering | React, Next.js, APIs, databases and deployment | [ai-content-studio](https://github.com/Rythmokay/ai-content-studio) |
+| System Design | LLD, HLD, design trade-offs and scalability | Planned |
+| AI Engineering | RAG, LLM integration, computer vision and evaluation | [knowledge-excel-rag](https://github.com/Rythmokay/knowledge-excel-rag) · [ai-news-weather-assistant](https://github.com/Rythmokay/ai-news-weather-assistant) |
+| QA & Test Automation | Test design, API testing, UI automation, CI and quality gates | Planned |
+| Shopify Development | Liquid, theme development, Storefront APIs and commerce integrations | Planned |
+| Developer Portfolio | Projects, experience and technical writing | [developer-portfolio](https://github.com/Rythmokay/developer-portfolio) |
+
+## Engineering practices
+
+- Clear documentation and reproducible setup instructions
+- Maintainable code, modular architecture and appropriate automated tests
+- Secure configuration and responsible handling of proprietary code
+- Measurable improvements, explicit trade-offs and continuous learning
 
 ## Work with me
 
-I’m open to Android and mobile-focused full-stack roles. For project work, I can take on a Kotlin feature, an API integration or maintenance on an existing Android app.
-
-Have a role or an app that needs work? [Email me](mailto:rythm.meta@gmail.com).
+Open to Android, backend and full-stack software engineering opportunities. [Get in touch](mailto:rythm.meta@gmail.com).
