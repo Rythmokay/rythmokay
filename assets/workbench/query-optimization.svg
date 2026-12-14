@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Django SQL queries reduced from 1,753 to 4, measured on 250 seeded orders, not production">
+<rect width="1000" height="220" rx="10" fill="#0C2B22"/><rect x="1" y="1" width="998" height="218" rx="9" fill="none" stroke="#3C554E"/>
+<text x="32" y="35" fill="#B4CBC1" font-family="monospace" font-size="15" letter-spacing="2">DJANGO / QUERY PROFILE</text>
+<text x="32" y="70" fill="#B4CBC1" font-family="monospace" font-size="15">BEFORE</text><text x="552" y="70" fill="#B4CBC1" font-family="monospace" font-size="15">AFTER</text>
+<text x="30" y="132" fill="#F9F7F2" font-family="Arial,sans-serif" font-size="65" font-weight="700">1,753</text><path d="M438 106H498M486 94L498 106L486 118" fill="none" stroke="#B4CBC1" stroke-width="3"/>
+<text x="550" y="132" fill="#F9F7F2" font-family="Arial,sans-serif" font-size="65" font-weight="700">4</text><text x="960" y="126" fill="#B4CBC1" text-anchor="end" font-family="Arial,sans-serif" font-size="23">SQL queries</text>
+<rect x="32" y="151" width="392" height="8" rx="4" fill="#A3B9AE"/><rect x="552" y="151" width="392" height="8" rx="4" fill="#3C554E"/><rect x="552" y="151" width=".895" height="8" fill="#F9F7F2"/>
+<text x="32" y="195" fill="#F9F7F2" font-family="Arial,sans-serif" font-size="20">250 seeded orders · Not a production benchmark</text></svg>
